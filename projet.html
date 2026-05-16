@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Projets</title>
+	<link rel="stylesheet" href="style.css">
+	<style>
+		.gridlayout{
+			display: grid;
+			grid-template-columns: 460px 460px 460px;
+			grid-template-rows: 460px 460px 460px 460px 460px 460px 460px;
+			border: 1px solid white;
+			gap: 28px;
+			justify-content: center;
+		}
+
+		.griditem{
+			border: 1px solid orange;
+			grid-row-start: 1;
+			grid-row-end: 3;
+			grid-column-start: 1;
+			grid-column-end: 2;
+		}
+
+		.griditem2{
+			border: 1px solid orange;
+			grid-row-start: 1;
+			grid-row-end: 2;
+			grid-column-start: 2;
+			grid-column-end: 3;
+		}
+
+		.griditem3{
+			border: 1px solid orange;
+			grid-row-start: 1;
+			grid-row-end: 2;
+			grid-column-start: 3;
+			grid-column-end: 4;
+		}
+		
+		.griditem4{
+			border: 1px solid orange;
+			grid-row-start: 2;
+			grid-row-end: 3;
+			grid-column-start: 2;
+			grid-column-end: 4;
+		}
+
+		.griditem5{
+			border: 1px solid orange;
+			grid-row-start: 3;
+			grid-row-end: 5;
+			grid-column-start: 1;
+			grid-column-end: 3;
+		}
+	</style>
+</head>
+<body>
+	
+	<header>
+		<nav>
+			<div class="Nav">
+				<h3><a href="projet.html">Projets</a></h3>
+				<h3><a href="index.html">Accueil</a></h3>
+				<h3><a href="apropos.html">A propos de moi</a></h3>
+			</div>
+		</nav>
+	</header>
+
+	<main class="gridlayout">
+
+		<div class="griditem"></div>
+		<div class="griditem2"></div>
+		<div class="griditem3"></div>
+		<div class="griditem4"></div>
+		<div class="griditem4"></div>
+		
+
+	</main>
+
+
+	
+
+</body>
+
+</html>
