@@ -8,15 +8,15 @@
 	<style>
 		.gridlayout{
 			display: grid;
-			grid-template-columns: 460px 460px 460px;
-			grid-template-rows: 460px 460px 460px 460px 460px 460px 460px;
-			border: 1px solid white;
+			grid-template-columns: 280px 280px 280px 280px 280px;
+			grid-template-rows: 280px 280px 280px 280px;
+			border: 1px;
 			gap: 28px;
 			justify-content: center;
 		}
 
 		.griditem{
-			border: 1px solid orange;
+			border: 1px;
 			grid-row-start: 1;
 			grid-row-end: 3;
 			grid-column-start: 1;
@@ -24,7 +24,7 @@
 		}
 
 		.griditem2{
-			border: 1px solid orange;
+			border: 1px ;
 			grid-row-start: 1;
 			grid-row-end: 2;
 			grid-column-start: 2;
@@ -40,7 +40,7 @@
 		}
 		
 		.griditem4{
-			border: 1px solid orange;
+			border: 1px ;
 			grid-row-start: 2;
 			grid-row-end: 3;
 			grid-column-start: 2;
@@ -48,11 +48,75 @@
 		}
 
 		.griditem5{
+			border: 1px;
+			grid-row-start: 1;
+			grid-row-end: 3;
+			grid-column-start: 4;
+			grid-column-end: 5;
+		}
+
+		.griditem6{
+			border: 1px;
+			grid-row-start: 1;
+			grid-row-end: 2;
+			grid-column-start: 5;
+			grid-column-end: 6;
+		}
+
+		.griditem7{
 			border: 1px solid orange;
+			grid-row-start: 2;
+			grid-row-end: 3;
+			grid-column-start: 5;
+			grid-column-end: 6;
+		}
+
+		.griditem8{
+			border: 1px ;
 			grid-row-start: 3;
-			grid-row-end: 5;
+			grid-row-end: 6;
 			grid-column-start: 1;
 			grid-column-end: 3;
+		}
+
+		.griditem9{
+			border: 1px solid orange;
+			grid-row-start: 3;
+			grid-row-end: 4;
+			grid-column-start: 3;
+			grid-column-end: 5;
+		}
+
+		.griditem10{
+			border: 1px solid orange;
+			grid-row-start: 4;
+			grid-row-end: 6;
+			grid-column-start: 3;
+			grid-column-end: 4;
+		}
+
+		.griditem11{
+			border: 1px solid orange;
+			grid-row-start: 4;
+			grid-row-end: 6;
+			grid-column-start: 4;
+			grid-column-end: 5;
+		}
+
+		.griditem12{
+			border: 1px;
+			grid-row-start: 3;
+			grid-row-end: 6;
+			grid-column-start: 5;
+			grid-column-end: 6;
+		}
+
+		@media(
+			max-width: 800px
+		){
+			.gridlayout{
+				display: initial;
+			}
 		}
 	</style>
 </head>
@@ -70,12 +134,21 @@
 
 	<main class="gridlayout">
 
-		<div class="griditem"></div>
-		<div class="griditem2"></div>
+		<div class="griditem">
+			<img src="images/affichetulipe.jpg" alt="">
+			<a href="affiches.html"></a>
+		</div>
+		<div class="griditem2"><img src="images/photosnb.jpg" alt=""></div>
 		<div class="griditem3"></div>
-		<div class="griditem4"></div>
-		<div class="griditem4"></div>
-		
+		<div class="griditem4"><img src="images/logo-fishchips.jpg" alt=""></div>
+		<div class="griditem5"><img src="images/afficheNIFFF.jpg" alt=""></div>
+		<div class="griditem6"><img src="images/logo-home.jpg" alt=""></div>
+		<div class="griditem7"></div>
+		<div class="griditem8"><img src="images/afficheworkshop.jpg" alt=""></div>
+		<div class="griditem9"></div>
+		<div class="griditem10"></div>
+		<div class="griditem11"></div>
+		<div class="griditem12"><img src="images/newsletter.jpg" alt=""></div>
 
 	</main>
 

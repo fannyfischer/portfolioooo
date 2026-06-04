@@ -46,10 +46,16 @@ h1 { font-weight: var(--weight-light);}
 
 a{
 	text-decoration: none;
+	transition: 0.5s;
 }
 
 a:hover{
 	font-size: 32px;
+	transition: 0.5s;
+}
+
+a:not(:hover){
+	transition: 0.5s;
 }
 
 header{
@@ -70,3 +76,9 @@ footer a{
 	color: black;
 }
 
+.gridlayout img{
+	width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
