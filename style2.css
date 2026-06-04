@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+	background-color:#ff4f6f;
+	font-family: "Public Sans", sans-serif;
+	margin: 2rem;
+}
+
+:root{
+	--size-XXL: 64px;
+	--size-XL: 32px;
+	--size-L: 20px;
+	--size-M: 16px;
+	--size-S: 13px;
+
+}
+
+p{ font-size: var(--size-M);}
+h1{ font-size: var(--size-XXL);}
+
+/* Font Weight */
+:root{
+	--weight-light: 275;
+	--weight-regular: 382;
+	--weight-bold: 599;
+}
+
+h1 { font-weight: var(--weight-light)}
+
+body, p { font-weight: var(--weight-regular);}
+
+b, strong, h6, h5, h4, h3, h3 { font-weight: var(--weight-bold);}
+
+h1 { font-weight: var(--weight-light);}
+
+
+.Nav{
+	display: flex;
+	justify-content: space-between;
+	
+}
+
+.Nav a{
+	color: rgb(14, 13, 13);
+}
+
+a{
+	text-decoration: none;
+	transition: 0.5s;
+}
+
+a:hover{
+	font-size: 32px;
+	transition: 0.5s;
+}
+
+a:not(:hover){
+	transition: 0.5s;
+}
+
+header{
+	margin-left: 2.5%;
+	margin-right: 2.5%;
+	margin-bottom: 5%;
+}
+
+footer{
+	background-color: #ff4f6f;
+	padding: 0.25em;
+	padding-left: 2.5%;
+	margin-top: 5%;
+	
+}
+
+footer a{
+	color: black;
+}
+
+.gridlayout img{
+	width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+section{ min-height: 100vh;}
+
+section{
+	display: flex;
+	gap: 2rem;
+	flex-wrap: wrap;
+}

@@ -4,7 +4,7 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Document</title>
-	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="style2.css">
 	<style>
 		
 
@@ -25,3 +25,84 @@
 			<div class="griditem"></div>
 		</main>
 	</header>
+
+	<style media="screen">
+
+			/* Fonction essentielle */
+
+			section:nth-of-type(even) {flex-direction: row-reverse;}
+
+
+
+			/* bling */
+			section{
+				display: flex;
+				align-items: flex-start;
+				gap: 1rem;
+				margin: 4rem 0;
+				padding-top: 1rem;
+			}
+
+
+
+			p { max-width: 60ch;}
+
+			.vignette{
+				/* width: 15rem; */
+				/* parce que j'utilise un système flex, la largeur ne marche pas donc il faut régler avec flex */
+				flex: 0 0 15rem;
+				aspect-ratio: 16/9;
+			}
+
+			.vignette img{
+				width: 100;
+				height: 100%;
+				object-fit: cover;
+			}
+		</style>
+
+	</head>
+	<body>
+
+		<section>
+			<div class="vignette">
+				<img src="big/afficheworkshop-web.jpg">
+			</div>
+			<div class="description">
+				<h3>STREETFOOD VISUAL FACTORY</h3>
+				<p>Ce projet a été réalisé lors d'un workshop durant la première année. L'objectif était de créer une affiche en experimentant différentes techniques et en faire des couches pour ensuite créer un visuel. Réalisé en collaboration avec une camarade; Abby Favre.</p>
+			</div>
+		</section>
+
+		<section>
+			<div class="vignette">
+				<img src="big/GR441_Fischer_Fanny_affichetulipe-web.jpg">
+			</div>
+			<div class="description">
+				<h3>Consectetur adipisicing elit</h3>
+				<p>Natus dolor alias assumenda veritatis inventore velit et obcaecati quod. Fuga, nihil. Distinctio minus iusto labore fugit animi explicabo dolore, repellat ducimus. Recusandae sed magni fugiat commodi rem. Eum harum aperiam sit fuga earum sequi accusamus iusto voluptate doloribus. Enim veritatis corporis soluta a.</p>
+			</div>
+		</section>
+
+		<section>
+			<div class="vignette">
+				<img src="rsrc/img3.jpg">
+			</div>
+			<div class="description">
+				<h3>Sed do eiusmod tempor incididunt</h3>
+				<p>Quam consequuntur dolorum consequatur vitae accusantium asperiores incidunt ipsum quidem, ipsa assumenda natus repudiandae laborum expedita sit error dicta nobis illum omnis. Maxime eos sint non, id dolores facilis suscipit nobis dolore molestiae perferendis unde laborum ipsam error. Sint, quae commodi. Magni, deserunt soluta.</p>
+			</div>
+		</section>
+
+		<section>
+			<div class="vignette">
+				<img src="rsrc/img4.jpg">
+			</div>
+			<div class="description">
+				<h3>Labore et dolore magna aliqua</h3>
+				<p>Vitae iste libero a officiis. Provident corporis minus perspiciatis at. Reprehenderit quam perspiciatis voluptatibus atque officiis id modi tempora nisi ipsam aspernatur. Obcaecati quisquam nulla perspiciatis ullam, maxime rem animi laboriosam nihil quidem quos sed quibusdam dolor quo delectus praesentium, consequatur sunt. Eveniet, hic.</p>
+			</div>
+		</section>
+
+	</body>
+</html>
