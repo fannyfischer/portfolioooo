@@ -20,10 +20,6 @@
 				<h3><a href="apropos.html">A propos de moi</a></h3>
 			</div>
 		</nav>
-
-		<main>
-			<div class="griditem"></div>
-		</main>
 	</header>
 
 	<style media="screen">
@@ -38,21 +34,28 @@
 			section{
 				display: flex;
 				align-items: flex-start;
-				gap: 1rem;
-				margin: 4rem 0;
-				padding-top: 1rem;
+				/* gap: 1rem; */
+				margin: 1em ;
+				padding-top: 0.5rem;
+				margin-left: 2,5%;
 			}
 
 
 
 			p { max-width: 60ch;}
 
-			.vignette{
+			.vigtte{
 				/* width: 15rem; */
 				/* parce que j'utilise un système flex, la largeur ne marche pas donc il faut régler avec flex */
 				flex: 0 0 15rem;
-				aspect-ratio: 16/9;
+				aspect-ratio: 4/5;
 			}
+
+			/* .droite{
+				flex: 0 0 15rem;
+				aspect-ratio: 4/5;
+				text-align: right;
+			} */
 
 			.vignette img{
 				width: 100;
